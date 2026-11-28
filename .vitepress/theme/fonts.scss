@@ -103,6 +103,7 @@ html {
 
   &.pixel {
     font-family: "Dylex", monospace;
+    font-size: 13px;
   }
 }
 /* stylelint-enable font-family-name-quotes */
@@ -237,6 +238,8 @@ html.pixel {
 
   .VPBadge {
     font-family: var(--vp-font-family-mono);
+    letter-spacing: 0.05px;
+    text-shadow: none;
   }
 
   .vp-doc {
@@ -251,11 +254,6 @@ html.pixel {
       font-family: "Plain Pixel";
       text-shadow: 1px 1px var(--ctp-latte-overlay0);
       line-height: 1.3em;
-
-      .VPBadge {
-        letter-spacing: 0.05px;
-        text-shadow: none;
-      }
     }
 
     h2 {
@@ -278,24 +276,22 @@ html.pixel {
     }
   }
 
-  .title {
+  .vp-code-group .tabs label,
+  .VPFeature p.details,
+  #dateWidget,
+  .custom-block :is(p, li),
+  .nicecard p,
+  .title,
+  .VPButton {
     font-size: 13px;
     font-family: var(--vp-font-family-mono);
   }
 
   .VPButton {
-    font-size: 13px;
     font-weight: normal;
-    font-family: var(--vp-font-family-mono);
 
     &.brand,
     &.medium {
-      font-size: 13px;
-    }
-  }
-
-  .custom-block {
-    p {
       font-size: 13px;
     }
   }
@@ -316,12 +312,4 @@ html.pixel {
     font-size: 13px !important;
     line-height: 12px !important;
   }
-
-  .vp-code-group .tabs label,
-  .VPFeature p.details,
-  #dateWidget {
-    font-family: var(--vp-font-family-mono);
-    font-size: 13px !important;
-  }
-
 }

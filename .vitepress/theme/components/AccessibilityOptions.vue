@@ -10,7 +10,7 @@ const { title } = useData()
     v-if="(title.includes('Home'))"
     class="accessibility my-[1em] bg-ctp-latte-base/100 dark:bg-ctp-mocha-crust/80 ccborder squareBoxShadow py-[0.5em] sansFont font-size-[16px]"
   >
-    <details>
+    <details class="accessibilitywidget">
       <summary>accessibility options</summary>
       <FontChanger />
       <PauseGifs />

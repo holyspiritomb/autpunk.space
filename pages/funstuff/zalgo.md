@@ -1,5 +1,6 @@
 ---
 title: Zalgo Generator
+description: "Corrupt plain text by stacking a bunch of diacritics."
 lastUpdated: false
 layout: doc
 prev:

@@ -1,11 +1,14 @@
 <script setup lang="ts">
 import figlet from "figlet";
-import { useClipboard, useStorage, useNow, useDateFormat } from "@vueuse/core";
-import { ref as deepRef, onMounted } from "vue";
+import { useClipboard, useStorage, useFavicon, useNow, useDateFormat } from "@vueuse/core";
+import { computed, ref as deepRef, onMounted } from "vue";
 import { loadFont as loadFontUtil, getAvailableFonts, getLoadedFonts } from "../util/fontLoader";
+import { useRouter } from "vitepress";
 import "@vstyler96/7.css/dist/7.scoped.css";
 import "@vstyler96/98.css/dist/98.scoped.css";
 import "./MyFiglet.scss";
+
+const { go } = useRouter()
 
 const chosenFont = deepRef("Future Smooth");
 const listOfFonts = deepRef(getAvailableFonts());
@@ -20,6 +23,12 @@ const figletText = deepRef("");
 const currentTime = useDateFormat(useNow(), 'HH:mm A');
 
 const preferredFont = useStorage("preferredFont", "vector", localStorage, {mergeDefaults: true});
+
+const favicon = computed( () => (preferredFont.value == "vector") ? '/images/w7_windows.png' : '/images/w98_windows.png' )
+
+// const volumeIcons = ["🔇", "🔈", "🔉", "🔊"];
+
+const volumeIcon = deepRef("🔊");
 
 const { copy, copied, isSupported } = useClipboard({
   legacy: true,
@@ -120,6 +129,7 @@ const windowsVersion = (st?) => {
 onMounted(() => {
   listOfFonts.value = getAvailableFonts();
   initializeDefaultFonts();
+  useFavicon(favicon);
 })
 </script>
 
@@ -261,8 +271,8 @@ onMounted(() => {
             </label>
             <textarea
               id="inputText"
-              class="h-[100px] w-[200px] block"
               v-model="textToFiglet"
+              class="h-[100px] w-[200px] block"
               @input="generateArt"
             ></textarea>
           </div>
@@ -300,14 +310,42 @@ onMounted(() => {
         </div>
       </div>
       <div id="winTaskBar">
-        <div class="taskbar">
-          <button class="start-button"></button>
+        <div 
+          class="taskbar"
+          role="toolbar"
+          aria-label="Taskbar"
+        >
+          <button
+            class="start-button"
+            aria-haspopup="menu"
+            aria-expanded="false"
+            aria-label="Start"
+            title="Start"
+          ></button>
+          <button
+            v-if="(preferredFont == 'pixel')"
+            class="taskbar-show-desktop" 
+            aria-label="Show desktop"
+            @click="go('/pages/funstuff/')"
+          ></button>
+          <slot />
           <div class="taskbar-items">
-            <slot />
           </div>
+          <button
+            v-if="(preferredFont == 'pixel')"
+            class="taskbar-volume-button"
+          >
+            {{ volumeIcon }}
+          </button>
           <div class="taskbar-tray">
             <time class="taskbar-clock px-[0.5em]">{{ currentTime }}</time>
           </div>
+          <button
+            v-if="(preferredFont == 'vector')"
+            class="taskbar-show-desktop" 
+            aria-label="Show desktop"
+            @click="go('/pages/funstuff/')"
+          ></button>
         </div>
       </div>
     </div>

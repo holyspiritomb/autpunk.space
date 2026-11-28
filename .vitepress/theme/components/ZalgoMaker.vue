@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import zalgo, { banish } from '@favware/zalgo';
-import { useClipboard } from "@vueuse/core";
+import { useClipboard, useFavicon } from "@vueuse/core";
 import { ref, onMounted } from 'vue';
 
 const { copy, copied, isSupported } = useClipboard({
@@ -8,6 +8,10 @@ const { copy, copied, isSupported } = useClipboard({
   copiedDuring: 3000,
   read: false,
 });
+
+const favicon = useFavicon()
+
+favicon.value = "/images/galaxy_spiral.png";
 
 const zLevels = ["default", "mini", "maxi", "banish"]
 
@@ -65,6 +69,7 @@ onMounted( () => {
     <div class="my-[0.25em] text-center">
       <label
         for="corruption"
+        id="zalgoLabel"
       >
         level
       </label>
@@ -114,6 +119,7 @@ onMounted( () => {
       >
         <button
           class="boxPress defaultColors px-[1em] mx-[0.5em]"
+          :style="(zalgoTxt) ? 'visibility: visible' : 'visibility: hidden'"
           @click="copy(zalgoTxt)"
         >
           <span v-if="!copied">copy</span>

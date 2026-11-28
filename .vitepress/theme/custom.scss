@@ -144,7 +144,7 @@
   --vp-button-alt-hover-bg: var(--ctp-mocha-base);
   --vp-button-alt-active-bg: var(--ctp-mocha-base);
   --vp-code-block-bg: var(--ctp-mocha-crust);
-  --vp-code-bg: var(--ctp-mocha-crust);
+  --vp-code-bg: var(--ctp-mocha-base);
   --vp-code-lang-color: var(--ctp-macchiato-sky);
   --vp-custom-block-danger-bg: var(--ctp-mocha-crust);
   --vp-custom-block-danger-text: var(--ctp-mocha-red);
@@ -162,21 +162,25 @@
   --vp-nav-bg-color: rgb(var(--ctp-mocha-crust-rgb) / 0.75);
   --vp-local-nav-bg-color: rgb(var(--ctp-mocha-crust-rgb) / 0.75);
   --vp-home-hero-image-background-image: linear-gradient(-45deg, var(--ctp-mocha-sky) 50%, var(--ctp-mocha-pink) 50%);
+  --body-text-shadow:
+    1px 0 0 var(--vp-c-bg),
+    -1px 0 0 var(--vp-c-bg),
+    0 1px 0 var(--vp-c-bg),
+    0 -1px 0 var(--vp-c-bg),
+    1px 1px 0 var(--vp-c-bg),
+    -1px -1px 0 var(--vp-c-bg),
+    1px -1px 0 var(--vp-c-bg),
+    -1px 1px 0 var(--vp-c-bg);
 
   img.darkInvert {
     filter: invert(100);
   }
 
-  .vp-doc p {
-    text-shadow:
-      1px 0 0 var(--vp-c-bg),
-      -1px 0 0 var(--vp-c-bg),
-      0 1px 0 var(--vp-c-bg),
-      0 -1px 0 var(--vp-c-bg),
-      1px 1px 0 var(--vp-c-bg),
-      -1px -1px 0 var(--vp-c-bg),
-      1px -1px 0 var(--vp-c-bg),
-      -1px 1px 0 var(--vp-c-bg);
+  .VPDocFooter :is(.edit-link .VPLink, p),
+  .VPHomeHero p.tagline,
+  .VPFooter p,
+  .vp-doc :is(p, li) {
+    text-shadow: var(--body-text-shadow);
   }
 
   body,
@@ -195,10 +199,6 @@
     @apply bg-ctp-mocha-base/90 hover:bg-ctp-mocha-crust;
 
     transition: 0.25s;
-  }
-
-  p {
-    text-shadow: 0 0 3px var(--ctp-mocha-crust);
   }
 }
 
@@ -291,7 +291,7 @@ html {
   ul:not(.VPDocOutlineItem) {
     li {
       &::marker {
-        content: "\25b6  "; /* triangle */
+        content: "\2bc8  "; /* triangle */
         font-family: Dylex, Cozette, monospace;
         font-size: 13px;
       }
@@ -308,13 +308,13 @@ html {
     }
   }
 
-  details {
+  details:not(.accessibilitywidget) {
     summary::marker {
-      content: "+  ";
+      content: "\2bc8  ";
     }
 
-    &[open] summary::marker {
-      content: "–  ";
+    &[open] > summary::marker {
+      content: "\2bc6  ";
     }
   }
 
@@ -429,6 +429,7 @@ html {
       display: none;
     }
 
+    #zalgoLabel,
     button,
     select,
     option {
@@ -527,4 +528,27 @@ div.accessibility {
     -1px -1px 0 var(--vp-c-bg),
     1px -1px 0 var(--vp-c-bg),
     -1px 1px 0 var(--vp-c-bg);
+}
+
+div.fontChangerComponent {
+  @apply my-2 mx-auto;
+
+  select,
+  option {
+    @apply font-size-[16px] sansFont;
+
+    color: inherit;
+  }
+
+  select {
+    @apply px-[0.5em] mx-[0.5em] ccborder;
+
+    background-color: var(--vp-c-bg);
+    min-width: 75px;
+
+    option {
+      color: inherit;
+      background-color: inherit;
+    }
+  }
 }

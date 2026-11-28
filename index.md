@@ -28,8 +28,8 @@ features:
     details: corrupt text by stacking a ton of diacritics
     link: /pages/funstuff/zalgo
     icon:
-        src: /images/yikes.png
-        alt: "yikes"
+        src: /images/galaxy_spiral.png
+        alt: "a galaxy-print spiral shape"
   - title: Make Wordart
     icon:
         src: /images/galaxy_floppy.png

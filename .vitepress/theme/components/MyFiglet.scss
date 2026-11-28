@@ -14,10 +14,21 @@
 
 html {
   div#myContainer {
-    overflow-y: scroll;
+    overflow-y: hidden;
 
     &:has(>.win98) {
       @apply bg-[#008080] bg-hero-texture-black/50;
+
+      @media screen and (height <= 768) {
+        > div.win98 > div.window {
+          max-height: calc(100vh - 48px);
+
+          #outputFigDisplay {
+            max-height: 325px;
+            overflow-y: scroll;
+          }
+        }
+      }
 
       label {
         padding-inline: unset;
@@ -33,12 +44,37 @@ html {
       }
 
       #winTaskBar {
-        background-color: #c0c0c0;
+        .taskbar {
+          background-color: #c0c0c0;
+          height: 30px;
+
+          > button.taskbar-show-desktop {
+            width: 26px;
+            min-width: unset;
+            height: 26px;
+            background-image: url("/images/show-desktop-98.png");
+            background-position: center;
+            background-repeat: no-repeat;
+          }
+
+          > button.taskbar-app-button,
+          > button.taskbar-volume-button {
+            padding-left: unset;
+            padding-right: unset;
+            padding-top: unset;
+            padding-bottom: unset;
+            width: 26px;
+            min-width: unset;
+            height: 26px;
+            text-align: center;
+            vertical-align: middle;
+          }
+        }
 
         time {
           @apply mspixel;
 
-          font-size: 11px;
+          font-size: 11px !important;
           color: black;
           padding-left: 25px;
         }
@@ -47,6 +83,26 @@ html {
 
     &:has(>.win7) {
       @apply bg-[#4580c4];
+
+      @media screen and (height <= 768) {
+        > .win7 > div.window {
+          // max-height: calc(100vh - 75px);
+          overflow-y: hidden;
+          z-index: 50;
+
+          #outputFigDisplay {
+            max-height: 250px;
+            overflow-y: scroll;
+          }
+
+          &:has(details[open]) {
+            #outputFigDisplay {
+              max-height: 200px;
+              overflow-y: scroll;
+            }
+          }
+        }
+      }
 
       #outputFigDisplay {
         background-color: #fff;
@@ -70,12 +126,32 @@ html {
       }
 
       #winTaskBar {
-        background: linear-gradient(to bottom, rgb(60 100 150 / 0.8), rgb(20 40 70 / 0.9));
+        .taskbar {
+          background: linear-gradient(to bottom, rgb(60 100 150 / 0.8), rgb(20 40 70 / 0.9));
 
-        time {
+          > button.taskbar-show-desktop {
+            background: transparent;
+            width: 10px;
+            border-color: transparent;
+            box-shadow: none;
+            min-width: unset;
+            max-height: unset;
+            height: 54px;
+            cursor: default;
+
+            &::before,
+            &::after {
+              border-color: rgb(255 255 255 / 0.1);
+              background: unset;
+              background-image: linear-gradient(to bottom, rgb(255 255 255 / 0.1), rgb(0 0 0 / 0));
+            }
+          }
+        }
+
+        time.taskbar-clock {
           color: whitesmoke;
           padding-left: 25px;
-          font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+          font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
         }
       }
 
@@ -116,6 +192,11 @@ html {
       bottom: 0;
       left: 0;
       right: 0;
+      user-select: none;
+
+      .start-menu {
+        width: 300px;
+      }
     }
 
     dialog#alert {
@@ -198,6 +279,7 @@ html {
       select,
       label,
       option,
+      time,
       button.figcopy,
       .title-bar-text,
       .status-bar-field,

@@ -1,5 +1,6 @@
 ---
 title: Figlet Generator
+description: "Make ASCII text art with figlet.js!"
 lastUpdated: false
 layout: false
 sidebar: false
@@ -11,5 +12,4 @@ import FontChanger from "../../.vitepress/theme/components/FontChanger.vue";
 </script>
 <MyFiglet>
     <FontChanger />
-    <NiceButton href="/pages/funstuff/" text="Fun Stuff Index" />
 </MyFiglet>

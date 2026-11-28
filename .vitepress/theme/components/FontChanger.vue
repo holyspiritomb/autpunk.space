@@ -33,7 +33,7 @@ onMounted(() => {
 </script>
 
 <template>
-  <div class="my-2 mx-auto">
+  <div class="fontChangerComponent">
     <label
       v-if="(!title.startsWith('Figlet'))"
       for="fontSelectEl"
@@ -59,23 +59,3 @@ onMounted(() => {
     </select>
   </div>
 </template>
-
-<style scoped>
-div {
-  select, option {
-    @apply font-size-[16px] sansFont;
-    color: inherit;
-  }
-
-  select {
-    @apply px-[0.5em] mx-[0.5em] ccborder;
-    background-color: var(--vp-c-bg);
-    min-width: 75px;
-
-    option {
-      color: inherit;
-      background-color: inherit;
-    }
-  }
-}
-</style>

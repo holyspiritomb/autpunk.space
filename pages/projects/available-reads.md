@@ -2,6 +2,7 @@
 title: Available Reads
 description: A story of the first time I tried to fork a browser extension.
 lastUpdated: true
+order: 999
 prev:
     text: 'Projects'
     link: '/pages/projects/'
