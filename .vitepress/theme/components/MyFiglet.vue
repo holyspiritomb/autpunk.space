@@ -148,6 +148,9 @@ onMounted(() => {
             <div
               class="title-bar-text"
             >
+              <img
+                :src="(preferredFont == 'vector') ? '/images/w7_help_16.png' : '/images/w98_help_book_16.png'"
+              />
               Help
             </div>
             <div class="title-bar-controls">
@@ -171,6 +174,9 @@ onMounted(() => {
           <div
             class="title-bar-text"
           >
+            <img
+              :src="(preferredFont == 'vector') ? '/images/w7_fonts_16.png' : '/images/w2k_fonts_16.png'"
+            />
             Figlet Generator
           </div>
           <div class="title-bar-controls">
@@ -330,6 +336,14 @@ onMounted(() => {
           ></button>
           <slot />
           <div class="taskbar-items">
+            <button class="taskbar-item">
+              <img src="/images/galaxy_floppy.png" />
+              <span
+                v-if="(preferredFont == 'pixel')"
+              >
+                Figlet Generator
+              </span>
+            </button>
           </div>
           <button
             v-if="(preferredFont == 'pixel')"
