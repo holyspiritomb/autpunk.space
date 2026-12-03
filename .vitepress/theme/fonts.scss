@@ -32,8 +32,8 @@
 @font-face {
   font-family: "Dylex";
   src:
-    url("/fonts/dylex/7x13B.woff2") format("woff2"),
-    url("/fonts/dylex/7x13B.ttf") format("truetype");
+    url("/fonts/dylex/Dylex_13px_Propo_Bold.woff2") format("woff2"),
+    url("/fonts/dylex/Dylex_13px_Propo_Bold.ttf") format("truetype");
   font-weight: bold;
   font-display: swap;
   font-style: normal;
@@ -101,6 +101,13 @@ html {
     font-size: 16px;
   }
 
+  .VPHomeHero {
+    .tagline {
+      font-family: "Noto Sans Hebrew";
+      font-size: 20px;
+    }
+  }
+
   &.pixel {
     font-family: "Dylex", monospace;
     font-size: 13px;
@@ -134,7 +141,7 @@ html {
 
 @supports (font-variation-settings: normal) {
   html {
-    font-family: "Atkinson Hyperlegible Next", "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+    font-family: "Atkinson Hyperlegible Next Variable", "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
 
     .vp-doc,
     .is-home,
@@ -142,7 +149,7 @@ html {
     footer,
     header,
     .home {
-      font-family: "Atkinson Hyperlegible Next", "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      font-family: "Atkinson Hyperlegible Next Variable", "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
     }
 
     &.pixel {
@@ -150,10 +157,7 @@ html {
 
       nav,
       footer,
-      header {
-        font-family: Cozette, "Courier New", Courier, monospace;
-      }
-
+      header,
       .vp-doc,
       .is-home,
       .home {
@@ -166,7 +170,7 @@ html {
     --vp-font-family-base: "Atkinson Hyperlegible Next Variable";
 
     &.pixel {
-      --vp-font-family-base: Dylex, Cozette, monospace;
+      --vp-font-family-base: Dylex;
     }
   }
 }
@@ -182,14 +186,6 @@ html {
 
   p.tagline {
     @apply fw-400;
-
-    &::before {
-      content: "~ ";
-    }
-
-    &::after {
-      content: " ~";
-    }
   }
 }
 
@@ -198,41 +194,46 @@ kbd,
 samp,
 pre,
 .vp-code {
-  @apply victor victorFeatures;
+  @apply "victor victorFeatures";
 }
 
 html.pixel {
   .VPHomeHero {
     .tagline {
       font-family: "Plain Pixel";
-      font-size: 15pt;
+      font-size: 22pt;
     }
 
     h1.heading {
       font-family: "Plain Pixel";
       font-size: 45pt;
       text-shadow: none;
-
-      .name,
-      span.text {
-        font-family: "Ari-W9500", Arial, Helvetica, sans-serif;
-      }
     }
   }
 
+  #dateWidget,
   .VPBadge,
-  .VPLink,
-  .text,
-  .footnotes,
-  .details,
-  .message,
-  .copyright,
+  .VPButton,
+  .VPFeature p.details,
   .VPLastUpdated,
-  .menu,
-  .top-link,
-  .outline-link,
+  .VPLink,
   .VPLocalNavOutlineDropdown button,
-  .VPNavScreenMenuGroup button .button-text {
+  .VPNavScreenMenuGroup button .button-text,
+  .copyright,
+  .menu,
+  .message,
+  .outline-link,
+  .text,
+  .top-link,
+  .vp-code-group .tabs label {
+    font-family: var(--vp-font-family-mono);
+    font-size: 13px;
+  }
+
+  .footnotes,
+  .nicecard p,
+  .title,
+  .details {
     font-size: 13px;
   }
 
@@ -274,17 +275,6 @@ html.pixel {
       font-family: "Plain Pixel";
       text-shadow: 1px 1px var(--ctp-latte-overlay0);
     }
-  }
-
-  .vp-code-group .tabs label,
-  .VPFeature p.details,
-  #dateWidget,
-  .custom-block :is(p, li),
-  .nicecard p,
-  .title,
-  .VPButton {
-    font-size: 13px;
-    font-family: var(--vp-font-family-mono);
   }
 
   .VPButton {
