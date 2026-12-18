@@ -33,6 +33,7 @@ import NavScreenAfter from "./components/NavScreenAfter.vue";
 import useImageViewer from "vitepress-plugin-viewerjs";
 import BackToTopButton from "@miletorix/vitepress-back-to-top-button";
 import "@miletorix/vitepress-back-to-top-button/style.css"; 
+import "./icons.css";
 
 
 // devtools stuff {{{
