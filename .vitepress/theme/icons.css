@@ -68,22 +68,27 @@
   --icon: url("data:image/svg+xml,%3Csvg xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1em' height='1em' viewBox='0 0 12 12'%3E%3C!-- Icon from Dinkie Icons by atelierAnchor - https%3A%2F%2Fgithub.com%2Fatelier-anchor%2Fdinkie-icons%2Fblob%2Fmain%2FLICENSE --%3E%3Cpath fill='currentColor' d='M4 5H3v3h1Zm0 0h3V4H4Zm-3 6h1v-1H1Zm1-1h1V9H2Zm3 2h1v-2H5ZM0 7h2V6H0Zm4 2h3V8H4ZM1 3h1V2H1Zm1 1h1V3H2Zm6 6h1V9H8Zm1 1h1v-1H9ZM7 8h1V5H7ZM5 3h1V1H5Zm4 4h2V6H9ZM8 4h1V3H8Zm1-1h1V2H9Zm0 0'%2F%3E%3C%2Fsvg%3E");
 }
 
+.vpi-social-bluesky,
 .vpi-social-bluesky[style] {
   --icon: url("data:image/svg+xml,%3Csvg xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1em' height='1em' viewBox='0 0 24 24'%3E%3C!-- Icon from Pixel Icon by HackerNoon - https%3A%2F%2Fcreativecommons.org%2Flicenses%2Fby%2F4.0%2F --%3E%3Cpath fill='currentColor' d='M23 3v8h-1v2h-2v1h-2v1h2v1h1v3h-1v1h-1v1h-2v1h-2v-1h-1v-1h-1v-2h-2v2h-1v1H9v1H7v-1H5v-1H4v-1H3v-3h1v-1h2v-1H4v-1H2v-2H1V3h1V2h2v1h2v1h1v1h1v1h1v1h1v2h1v1h2V9h1V7h1V6h1V5h1V4h1V3h2V2h2v1z'%2F%3E%3C%2Fsvg%3E") !important;
 }
 
+.vpi-social-github,
 .vpi-social-github[style] {
   --icon: url("data:image/svg+xml,%3Csvg xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1em' height='1em' viewBox='0 0 24 24'%3E%3C!-- Icon from Pixel Icon by HackerNoon - https%3A%2F%2Fcreativecommons.org%2Flicenses%2Fby%2F4.0%2F --%3E%3Cpath fill='currentColor' d='M23 9v6h-1v2h-1v2h-1v1h-1v1h-1v1h-2v1h-1v-5h-1v-1h1v-1h2v-1h1v-1h1V9h-1V6h-2v1h-1v1h-1V7h-4v1H9V7H8V6H6v3H5v5h1v1h1v1h2v2H7v-1H6v-1H4v1h1v2h1v1h3v3H8v-1H6v-1H5v-1H4v-1H3v-2H2v-2H1V9h1V7h1V5h1V4h1V3h2V2h2V1h6v1h2v1h2v1h1v1h1v2h1v2z'%2F%3E%3C%2Fsvg%3E") !important;
 }
 
+.vpi-social-gitlab,
 .vpi-social-gitlab[style] {
   --icon: url("data:image/svg+xml,%3Csvg xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1em' height='1em' viewBox='0 0 24 24'%3E%3C!-- Icon from Pixel Icon by HackerNoon - https%3A%2F%2Fcreativecommons.org%2Flicenses%2Fby%2F4.0%2F --%3E%3Cpath fill='currentColor' d='M23 8v7h-1v1h-1v1h-1v1h-2v1h-1v1h-1v1h-2v1h-1v1h-2v-1h-1v-1H8v-1H7v-1H6v-1H4v-1H3v-1H2v-1H1V8h1V6h1V3h1V1h2v3h1v3h1v1h8V7h1V4h1V1h2v2h1v3h1v2z'%2F%3E%3C%2Fsvg%3E") !important;
 }
 
+.vpi-social-codeberg,
 .vpi-social-codeberg[style] {
   --icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%3E%3Cpath%20d%3D%22M12%207v1h-1v1h-1v1H9v1H8v1H7v1H6v2H5v1H4v2H2v-2H1V8h1V6h1V5h1V4h1V3h1V2h2V1h8v1h2v1h1v1h1v1h1v1h1v2h1v8h-1v2h-1v-1h-5v1h5v1h-1v1h-1v1h-1v-1h1v-1h1-3v2h1v1h-2v1H8v-1H6v-1H5v-1H4v-1H3v-1h1v1h1v1h1v1h2v1h8v-3h-1v-3h-1v-3h-1v-2h-1V8h1v2h2v1h-1v1h2v1h-1v1h3v1h-3v1h5v-1h-2v-2h-2v-2h-1V9h-1V8h-1V7z%22%2F%3E%3C%2Fsvg%3E") !important;
 }
 
+.vpi-social-archlinux,
 .vpi-social-archlinux[style] {
   --icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%3E%3Cpath%20d%3D%22M11%201h1v2h1v2h1v3h1v2h1v2h1v2h1v1h1v2h-1v-1h-1v1h1v1h1v-1h1v2h1v2h1v2h-1v-1h-2v-1h-2v-1h-3v-4h-1v-1h-1v-1h-2v1H9v5H6v1H4v1H2v1H1v-2h1v-2h1v-2h1v-2h1v-1h1v-2h1v-2h1V8h1v1h1V8H9V5h1V3h1z%22%2F%3E%3C%2Fsvg%3E") !important;
 }
