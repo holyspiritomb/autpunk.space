@@ -13,12 +13,18 @@ next: false
 
 [About Autism](https://autisticadvocacy.org/about-asan/about-autism/) from the Autistic Self-Advocacy Network
 
+[ADHD vs Autism: How to Tell the Difference (or Both)](https://neurodivergentinsights.com/adhd-vs-autism/)
+
 
 ## Existing with an autistic/adhd brain
 
 [Why the Practice of Mindfulness Might Backfire on Autistic People](https://www.thearticulateautistic.com/why-the-practice-of-mindfulness-might-backfire-on-autistic-people/) [archived version](https://web.archive.org/web/20261011224327/https://www.thearticulateautistic.com/why-the-practice-of-mindfulness-might-backfire-on-autistic-people/)
 
 [Why Meditation Works For Some People, But Not Others](https://www.theswaddle.com/why-meditation-works-for-some-people-but-not-others) [archived version](https://web.archive.org/web/20241126094639/https://www.theswaddle.com/why-meditation-works-for-some-people-but-not-others)
+
+## Masking and unmasking
+
+[LONG-READ – Autistic While Black in the UK: Masking, Codeswitching, and Other (Non)fictions](https://neuroclastic.com/long-read-autistic-while-black-in-the-uk-masking-codeswitching-and-other-nonfictions/)
 
 ## Background noise
 
@@ -35,3 +41,15 @@ next: false
 [Don't Mourn for Us](https://www.autreat.com/dont_mourn.html) by Jim Sinclair
 
 [Don't Ever Assume Autism Researchers Know What They're Doing](https://ballastexistenz.wordpress.com/2016/05/01/dont-ever-assume-autism-researchers-know-what-theyre-doing/) by Mel Baggs
+
+## Education
+
+[The Problem with Behaviorism](https://endseclusion.org/articles/the-problem-with-behaviorism/)
+
+[Neurodiversity, Behavior, and the Problem with PBIS](https://endseclusion.org/2024/05/18/neurodiversity-behavior-and-the-problem-with-pbis/)
+
+[Choice Doesn’t Fix It: Why PBIS Still Harms Kids](https://endseclusion.org/2025/10/13/choice-doesnt-fix-it-why-pbis-still-harms-kids/)
+
+[6 Reasons Why PBIS is a Terrible Idea](https://giftedguru.com/pbis-is-a-terrible-idea/)
+
+[Problematizing PBIS: Resource Round-up](https://www.unconditionallearning.org/blog/pbis-resource-roundup)

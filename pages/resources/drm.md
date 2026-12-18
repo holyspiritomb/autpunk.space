@@ -38,7 +38,7 @@ mobidrm -d -s $KINDLE_SERIAL_NUMBER book.azw
 
 But then Amazon announced they would stop letting users download DRM'ed ebook files via the website for adding to Kindles offline.
 
-BDE Amazon's "Download & Transfer via USB" option. May its memory be for a blessing. 🪦
+BDE Amazon's "Download & Transfer via USB" option. May its memory be for a blessing. &#x1FAA6;
 
 There do exist tools for decrypting Amazon's `KFX` format, but they require having downloaded the book to your Kindle (my Kindle was very unreliable at quickly downloading books) and for me, they would require running specific versions of old Windows-only binaries on Linux using specific versions of `wine`[^2], which is more work than I'm willing to do.
 

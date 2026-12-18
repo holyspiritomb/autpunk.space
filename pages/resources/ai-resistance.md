@@ -39,12 +39,9 @@ For the purposes of these resources, "AI" refers specifically to LLMs, LLM-power
 - [Miasma](https://austin-weeks.github.io/miasma/) poisons AI scrapers' training data by trapping AI crawlers in a slop loop. Written in Rust, Docker image available.
 - [Nepenthes](https://zadzmo.org/code/nepenthes/) is a honeypot for AI scrapers that traps them endlessly in markov-chain-generated text that links back to itself. Developer warns of significant CPU load with use, and that any site it's deployed on is likely to disappear from search indices^[Which may be desirable, if you don't want search engines to find your content.]. Written in Lua. Docker image available.
 
-## Operating systems
+## Removing AI
 
 - [Remove Windows 11 AI](https://github.com/zoicware/RemoveWindowsAI) forces removal of Copilot, Recall and other AI features Microsoft forced you to install on Windows 11 via updates.
-
-## Tips and Tricks
-
 - [Anti-AI Google Search Tips](https://github.com/laylavish/TipsTricksGoogleSearch)
 
 ## Browser extensions
@@ -60,6 +57,7 @@ For the purposes of these resources, "AI" refers specifically to LLMs, LLM-power
 ## Detecting AI use
 
 - [SlopTracker](https://sloptracker.org/): A tool to test Spotify tracks.
+- [AI Pixel Art and How to Detect Them](https://drive.google.com/file/d/1bxDmREBn-TkTe-GkcLVD9_bVw3nokehI/view?usp=drive_link): a visual guide to the tells of AI pixel graphics.
 
 
 ## Further Reading
