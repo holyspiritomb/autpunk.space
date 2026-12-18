@@ -8,10 +8,10 @@ head:
 
 hero:
   name: "autpunk space"
-  tagline: the horrors persist but so do we
+  tagline: now on computers
   image:
     src: /images/galaxy_heart_pixel.png
-    alt: A pixelated Milky Way galaxy emoji, clipped into a heart shape. It has a glowy pink and blue blurred shadow behind it.
+    alt: A pixelated Milky Way galaxy emoji, clipped into a heart shape. It has a glowy blurred shadow behind it.
   actions:
     - theme: brand
       text: about
@@ -30,7 +30,7 @@ features:
     icon:
         src: /images/galaxy_spiral.png
         alt: "a galaxy-print spiral shape"
-  - title: Make Wordart
+  - title: ASCII Wordart
     icon:
         src: /images/galaxy_floppy.png
         alt: "galaxy-print floppy disk emoji"

@@ -73,15 +73,15 @@ I have a lot of opinions about typefaces and I enjoy fonts that come with option
 - [Plain Pixel by  Douglas Vautour (Burpy Fresh)](https://burpyfresh.itch.io/plain-pixel) for Yiddish text and headings. Plain Pixel is licensed under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) and I made no modifications other than compressing the truetype into `WOFF2` with `fonttools`.
 - [Cozette with crossed 7](https://github.com/the-moonwitch/Cozette/releases) is used in code blocks and the figlet generator input and output.
 - [Ari-W9500](https://www.fontstruct.com/fontstructions/show/2368522/ari-w9500) and [Ari-W9500 Bold](https://www.fontstruct.com/fontstructions/show/2376682/ari-w9500-1) by [Catterio Sylt](https://www.fontstruct.com/fontstructors/2105602/catterio) for figlet generator body text.
-- [Gnu Unifont 18, planes 0 and 1](https://www.unifoundry.com/unifont/index.html): dual licensed under GPL 2 and SIL OFL 1.1, used on the unicode text styler page, split by unicode block and compressed into `WOFF2`.
+- [Gnu Unifont 18, planes 0 and 1](https://www.unifoundry.com/unifont/index.html): dual licensed under GPL 2 and SIL OFL 1.1, used on the unicode text styler page.
 - [UnifontEX](https://stgiga.github.io/UnifontEX/sleek.htm) is used with the unicode text styler in pixel and vector mode.
 
 ### Vector fonts^[Technically all of the fonts used on this site are vector fonts because the pixel fonts have been vectorized for web use.]
-- [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont/) for body text. It was specifically designed for low vision.
-- [Victor Mono](https://rubjo.github.io/victor-mono/) is the main code font. I have enabled the options for slashed 7 and straighter 6 and 9. Victor Mono has *`cursive italics`*.
-- [Noto Serif Hebrew](https://fontsource.org/fonts/noto-serif-hebrew) and [Noto Sans Hebrew](https://fontsource.org/fonts/noto-sans-hebrew) are used for Yiddish text.
+- Body text: [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont/)
+- Code: [Victor Mono](https://rubjo.github.io/victor-mono/). I have enabled the options for slashed 7 and straighter 6 and 9. Victor Mono has *`cursive italics`*.
+- Yiddish text: [Noto Serif Hebrew](https://fontsource.org/fonts/noto-serif-hebrew) and [Noto Sans Hebrew](https://fontsource.org/fonts/noto-sans-hebrew)
 
-## Additional libraries used
+## Additional js libraries
 - [@favware/zalgo](https://www.npmjs.com/package/@favware/zalgo) zalgofies and unzalgofies text in the zalgo generator.
 - [figlet.js](https://www.npmjs.com/package/figlet) transforms plain text into output in the figlet generator.
 - [unicode-font-styles](https://www.npmjs.com/package/unicode-font-styles) converts text in the unicode text styler toy.
@@ -95,3 +95,4 @@ I have a lot of opinions about typefaces and I enjoy fonts that come with option
 - [NB Pixel Font Studio](https://nimblebeastscollective.itch.io/pixel-font-studio) for modifying Dylex Terminal to be a proportional font.
 - [Paint.NET](https://paint.net/): for most image editing.
 - [GNU Image Manipulation Program](https://www.gimp.org/): for creating still versions of animated gifs and making parts of images transparent. The light-mode background image was created by turning the dark background's darkest color transparent.
+- [GodSVG](https://mewpurpur.itch.io/godsvg): for creating a pixel Codeberg icon and a pixel Arch Linux icon.

@@ -1,5 +1,5 @@
 ---
-title: Mass Surveillance
+title: "Mass Surveillance"
 description: How automatic license plate readers work and what you can do about it.
 outline: deep
 lastUpdated: true
@@ -10,7 +10,7 @@ next: false
 ---
 # {{ $frontmatter.title }} <Badge>under construction</Badge>
 
-## DeFlock
+## Introduction to DeFlock
 
 Website: [DeFlock.org](https://deflock.org/)
 
@@ -28,6 +28,8 @@ These cameras collect data on millions of vehicles **regardless of whether the d
 
 [^2]: DeFlock homepage, accessed 3 October 2026.
 
+## ALPRs versus speed trap cameras
+
 What makes ALPRs substantially different from, say, a decade-old speed-limit-enforcing camera on I-95 in Virginia[^3]? The speed cameras in Virginia use high-speed photography to measure a vehicle's speed and don't store images of vehicles that aren't exceeding the limit. The speed cameras exist solely to photograph vehicles that are actually going Too Fast and to send speeding tickets to the vehicle owners by mail. ALPRs are live-feed video and keep data on every vehicle they record, without limit to retention. Virginia has to destroy all speed-camera data older than 21 days:
 
 [^3]: This is not to say that speed-limit cameras aren't problematic. They make travel through Virginia on I-95 annoying, and constantly having to glance at the speedometer to ensure you're not going above 55 MPH is probably not great for keeping focus on the road. I can't drive because of :sparkles: anxiety :sparkles: so I'm conjecturing based on my experiences as a passenger. But I don't think speed cameras like Virginia's are evil.
@@ -41,7 +43,7 @@ Information collected under this section pertaining to a specific violation shal
 Virginia doesn't want to make it a secret that the speed cameras are there either:
 
 ::: details Text from Virginia Code
-> (Effective until July 1, 2027) A conspicuous sign shall be placed within 1,000 feet of any school crossing zone, highway work zone, high-risk intersection segment, safety red zone, or National Park highway at which a photo speed monitoring device is used, indicating the use of the device. [...] At least two conspicuous signs shall be placed from any direction within 1,000 feet of any school crossing zone, highway work zone, high-risk intersection segment, safety red zone, or National Park highway at which a photo speed monitoring device is used, indicating the use of the device. [^5]
+> (Effective until July 1, 2027) A conspicuous sign shall be placed within 1,000 feet of any school crossing zone, highway work zone, high-risk intersection segment, safety red zone, or National Park highway at which a photo speed monitoring device is used, indicating the use of the device. [...] (Effective July 1, 2027) At least two conspicuous signs shall be placed from any direction within 1,000 feet of any school crossing zone, highway work zone, high-risk intersection segment, safety red zone, or National Park highway at which a photo speed monitoring device is used, indicating the use of the device. [^5]
 :::
 
 [^5]: [Code of Virginia, § 46.2-882.1](https://law.lis.virginia.gov/vacode/title46.2/chapter8/section46.2-882.1/), subsection J. Accessed 3 October 2026.
@@ -52,7 +54,9 @@ Virginia wants you to know you're being recorded! Because knowing a speed camera
 
 [^7]: The idea that antifa is an official organization with official leadership and governance is also ridiculous. Antifa isn't a corporation or a secret club or an HOA. It's an idea.
 
-Also fun facts: ALPRs might misidentify license plate characters regularly, so you could be arrested for your lawfully operated vehicle being misidentified as one involved in a crime[^8]. Cops have also used ALPRs for stalking[^9] and abortion surveillance[^10]. And the data we have on ALPRs doesn't show that they're actually helpful at solving crimes[^11]. Speed-limit enforcement via less-creepy high-speed cameras that are made obvious to drivers, though? Those seem to be pretty good at making drivers slow down[^12], even if it's only to avoid getting a speeding ticket.
+## Additional fun facts
+
+ALPRs might misidentify license plate characters regularly, so you could be arrested for your lawfully operated vehicle being misidentified as one involved in a crime[^8]. Cops have also used ALPRs for stalking[^9] and abortion surveillance[^10]. And the data we have on ALPRs doesn't show that they're actually helpful at solving crimes[^11]. Speed-limit enforcement via less-creepy high-speed cameras that are made obvious to drivers, though? Those seem to be pretty good at making drivers slow down[^12], even if it's only to avoid getting a speeding ticket.
 
 [^8]: ["Flock misread license plates in 71% of the alerts it sent to police in one California town"](https://www.businessinsider.com/flock-camera-misread-license-plate-reader-california-roseville-police-2026-7). Business Insider. 2026-07-31, Accessed 3 October 2026.
 
@@ -64,7 +68,7 @@ Also fun facts: ALPRs might misidentify license plate characters regularly, so y
 
 [^12]: Eduardo Cesar Amancio, Tatiana Maria Cecy Gadda, Matheus David Inocente Domingos, Jorge Tiago Bastos, Gabriela da Costa Bonetti, Sara Maria Pinho Ferreira, Anelise Schmitz, Oscar Oviedo-Trespalacios. Effectiveness of speed cameras in reducing speed: a systematic review. Accident Analysis & Prevention, Volume 231, 2026, 108488. ISSN 0001-4575, [https://doi.org/10.1016/j.aap.2026.108488](https://www.sciencedirect.com/science/article/pii/S0001457526000977).
 
-### What You Can Do
+## What You Can Do
 
 1. Contribute to the DeFlock database <Badge>difficulty: low</Badge>
 - [DeFlock Android app](https://play.google.com/store/apps/details?id=me.deflock.deflockapp)
@@ -74,19 +78,3 @@ Also fun facts: ALPRs might misidentify license plate characters regularly, so y
 2. Talk to friends and neighbors about why ALPRs are bad <Badge>difficulty: medium</Badge>
 
 3. Attend local town council and board of education meetings. [DeFlock has a guide with example speeches and email messages, and also a list of victories.](https://deflock.org/council) <Badge>difficulty: medium to hard</Badge>
-
-## Digital surveillance
-
-### Basics
-
-The Electronic Frontier Foundation maintains [a very good primer on digital security](https://ssd.eff.org/module-categories/basics). It teaches:
-
-- How to create good passwords (a good password is strong *and* memorable)
-- How full-disk encryption works on computers and phones
-- How end-to-end message encryption works and how to decide if a program offering it is secure
-
-<Badge>under construction</Badge>
-
-### Recommended Resources
-
-- [An Easy (& Bilingual) Guide to Encrypted Messaging](https://lorefiend.itch.io/encrypted-messaging-zine): a nice mini-zine in English and Spanish you can easily print, fold and distribute.
