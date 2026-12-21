@@ -15,6 +15,8 @@ next: false
 
 [ADHD vs Autism: How to Tell the Difference (or Both)](https://neurodivergentinsights.com/adhd-vs-autism/)
 
+[The Autistic as Fxxk Manifesto](https://www.autisticasfxxk.com/blog/manifesto/)
+
 
 ## Existing with an autistic/adhd brain
 
