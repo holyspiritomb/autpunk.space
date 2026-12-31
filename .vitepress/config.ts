@@ -31,6 +31,12 @@ export default defineConfig({
             new URL("/.vitepress/theme/components/LayoutBottom.vue", import.meta.url),
           ),
         },
+        {
+          find: /^.*\/VPSwitchAppearance\.vue$/,
+          replacement: fileURLToPath(
+            new URL("/.vitepress/theme/components/BigSwitchAppearance.vue", import.meta.url),
+          ),
+        },
       ],
     },
     build: {
